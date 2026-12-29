@@ -32,7 +32,7 @@ try { var t = localStorage.getItem("theme"); if (t === "dark" || t === "light") 
 <!-- The island. Without JavaScript it is a plain link to the projects. -->
 <div class="scrim" id="scrim" hidden></div>
 <nav class="island" id="island" aria-label="Projects">
-  <a class="pill" id="pill" href="#dynamite-island"><span class="tile" id="pill-tile"><img src="assets/avatar.jpg" width="28" height="28" alt=""></span><span class="pill-label" id="pill-label">Projects</span><kbd class="pill-key" aria-hidden="true">/</kbd></a>
+  <a class="pill" id="pill" href="#dynamite-island"><span class="tile" id="pill-tile" hidden></span><span class="pill-label" id="pill-label">Projects</span><kbd class="pill-key" aria-hidden="true">/</kbd></a>
   <div class="panel" id="panel" role="dialog" aria-modal="true" aria-label="Find a project" hidden>
     <div class="search">
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>

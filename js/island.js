@@ -185,7 +185,8 @@
     if (!hit || hit.target === current) return;
     current = hit.target;
     label.textContent = current.dataset.label;
-    fillTile(tile, current.id === "top" ? { avatar: true } : current.dataset);
+    tile.hidden = current.id === "top";
+    if (!tile.hidden) fillTile(tile, current.dataset);
     for (const el of [label, tile]) {
       el.classList.remove("swap");
       void el.offsetWidth;
