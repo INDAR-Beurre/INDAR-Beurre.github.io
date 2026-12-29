@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexandre Gake</title>
+<meta name="description" content="I build small, fast apps for Linux and Android, mostly in Rust, Kotlin and TypeScript.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://indar-beurre.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alexandre Gake">
+<meta property="og:description" content="I build small, fast apps for Linux and Android, mostly in Rust, Kotlin and TypeScript.">
+<meta property="og:url" content="https://indar-beurre.github.io/">
+<meta property="og:image" content="https://indar-beurre.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait of Alexandre Gake next to the line: I build small, fast apps for Linux and Android.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+document.documentElement.classList.add("js");
+try { var t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/island.js" defer></script>
+</head>
+<body>
+
+<!-- The island. Without JavaScript it is a plain link to the projects. -->
+<div class="scrim" id="scrim" hidden></div>
+<nav class="island" id="island" aria-label="Projects">
+  <a class="pill" id="pill" href="#dynamite-island"><span class="tile" id="pill-tile"><img src="assets/avatar.jpg" width="28" height="28" alt=""></span><span class="pill-label" id="pill-label">Projects</span><kbd class="pill-key" aria-hidden="true">/</kbd></a>
+  <div class="panel" id="panel" role="dialog" aria-modal="true" aria-label="Find a project" hidden>
+    <div class="search">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+      <input id="q" type="text" role="combobox" aria-expanded="true" aria-controls="results" aria-autocomplete="list" aria-label="Find a project" placeholder="Search projects" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+      <button type="button" id="close">Close</button>
+    </div>
+    <ul id="results" role="listbox" aria-label="Results"></ul>
+    <p id="nothing" role="status"></p>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="hero" id="top" data-label="Projects">
+    <div class="hero-text">
+      <h1>Alexandre Gake</h1>
+      <p class="statement">I build small, fast apps for Linux and Android, mostly in Rust, Kotlin and TypeScript.</p>
+      <p class="more">I like software that starts quickly, stays light and keeps out of the way.</p>
+      <p class="links"><a class="solid" href="https://github.com/INDAR-Beurre">INDAR-Beurre on GitHub</a></p>
+    </div>
+    <img class="portrait" src="assets/portrait-1200.jpg" srcset="assets/portrait-800.jpg 800w, assets/portrait-1200.jpg 1200w, assets/portrait.jpg 1700w" sizes="(min-width: 900px) 42vw, 92vw" width="1700" height="1900" fetchpriority="high" alt="Alexandre outdoors in a dark polo shirt, smiling slightly, with a meadow and trees behind.">
+  </header>
+
+  <section class="band dynamite" id="dynamite-island" data-label="Dynamite Island" data-icon="dynamite-island">
+    <div class="wrap">
+      <div class="text">
+        <h2>Dynamite Island</h2>
+        <p>A Dynamic Island for the mangoWM desktop. One black pill holds the app launcher, music, control centre, calendar, wallpapers, themes, power menu and clipboard.</p>
+        <p class="made">Rust and wlr-layer-shell, with no GTK or Qt in the island. It runs on mangoWM only.</p>
+        <p class="links"><a href="https://github.com/INDAR-Beurre/dynamite-island">Source code<span class="vh"> for Dynamite Island</span></a></p>
+        <p class="try"><button type="button" class="solid" id="try">Try it on this page</button> <span>The pill at the top is a small web version. <span class="keys">Press <kbd>/</kbd> to open it.</span></span></p>
+      </div>
+      <img class="shot" src="assets/dynamite-island-1200.webp" srcset="assets/dynamite-island-720.webp 720w, assets/dynamite-island-1200.webp 1200w" sizes="(min-width: 900px) 62vw, 92vw" width="1200" height="675" loading="lazy" alt="The island open as an app launcher: a black panel with a search field and a list of apps, over an illustrated wallpaper of cherry blossom and a snowy mountain.">
+    </div>
+  </section>
+
+  <section class="band rill" id="rill" data-label="Rill" data-letter="R">
+    <div class="wrap">
+      <div class="text">
+        <h2>Rill</h2>
+        <div>
+          <p>A small, quiet web browser for Linux. You get tabs and the page. There is no bundled Chromium, no account and no telemetry.</p>
+          <p class="made">Rust, GTK 3 and WebKitGTK. Version 1.1.0 is out.</p>
+          <p class="links"><a href="https://indar-beurre.github.io/Rill/">Website<span class="vh"> for Rill</span></a> <a href="https://github.com/INDAR-Beurre/Rill">Source code<span class="vh"> for Rill</span></a></p>
+        </div>
+      </div>
+      <img class="shot" src="assets/rill-1200.webp" srcset="assets/rill-720.webp 720w, assets/rill-1200.webp 1200w" sizes="(min-width: 1340px) 1240px, 92vw" width="1200" height="675" loading="lazy" alt="Rill showing a new tab: one slim row of tabs, an address bar, and a search field with three shortcuts above a dotted pattern.">
+    </div>
+  </section>
+
+  <section class="band gboard" id="coloros17-gboard" data-label="ColorOS 17 for Gboard" data-icon="gboard">
+    <div class="wrap">
+      <div class="boards">
+        <img src="assets/gboard-light.webp" width="490" height="351" loading="lazy" alt="The patched keyboard in its light theme: white keys on pale blue with a blue enter key.">
+        <img src="assets/gboard-dark.webp" width="490" height="351" loading="lazy" alt="The same keyboard in its dark theme: charcoal keys on near-black with a blue enter key.">
+      </div>
+      <div class="text">
+        <h2>ColorOS 17 for Gboard</h2>
+        <div>
+          <p>An unofficial Morphe patch that gives Gboard the ColorOS 17 interface and Liquid Glass keys. It also adds Rambler, voice typing that works offline in German, French and English.</p>
+          <p class="made">Java, for Gboard 18.8.3 on Android.</p>
+          <p class="links"><a href="https://github.com/INDAR-Beurre/coloros17-gboard">Source code<span class="vh"> for ColorOS 17 for Gboard</span></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band hoerraum" id="hoerraum" data-label="Hörraum" data-icon="hoerraum">
+    <div class="wrap">
+      <div class="text">
+        <h2>Hörraum</h2>
+        <p>A podcast player for Android, in German. Add your own RSS feeds or start from a curated catalogue of F.A.Z. podcasts. Episodes play offline, and transcripts are timed to the audio.</p>
+        <p class="made">Kotlin. Version 1.7.1. Not affiliated with the F.A.Z.</p>
+        <p class="links"><a href="https://indar-beurre.github.io/hoerraum/">Website<span class="vh"> for Hörraum</span></a> <a href="https://github.com/INDAR-Beurre/hoerraum">Source code<span class="vh"> for Hörraum</span></a></p>
+      </div>
+      <div class="phones">
+        <img src="assets/hoerraum-home.webp" width="720" height="1600" loading="lazy" alt="Hörraum’s home screen with the newest episode at the top, a row of shows and a list of new episodes.">
+        <img src="assets/hoerraum-player.webp" width="720" height="1600" loading="lazy" alt="Hörraum’s player with cover art, a progress bar, skip buttons and a transcript button.">
+      </div>
+    </div>
+  </section>
+
+  <section class="band prism" id="prism" data-label="Prism" data-icon="prism">
+    <div class="wrap">
+      <div class="phones">
+        <img src="assets/prism-screen.webp" width="720" height="1600" loading="lazy" alt="Prism showing one question about a file sync tool, with the answers from ChatGPT, Claude and Gemini stacked below it.">
+      </div>
+      <div class="text">
+        <h2>Prism</h2>
+        <p>An Android app that asks ChatGPT, Claude and Gemini the same question, so you can compare the answers on one screen.</p>
+        <p class="made">Kotlin.</p>
+        <p class="links"><a href="https://github.com/INDAR-Beurre/Prism">Source code<span class="vh"> for Prism</span></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band rest" id="more" data-label="More projects" data-letter="+">
+    <div class="wrap">
+      <h2>More projects</h2>
+      <ul class="list">
+        <li id="voxforge">
+          <h3>VoxForge</h3>
+          <p>Push-to-talk dictation for macOS and Windows. Whisper runs on your own machine. Tauri 2 and Rust, version 1.0.0.</p>
+          <p class="links"><a href="https://github.com/INDAR-Beurre/voxforge">Source code<span class="vh"> for VoxForge</span></a></p>
+        </li>
+        <li id="beurre">
+          <h3>beurre</h3>
+          <p>A coding agent for the terminal, built on Bun in TypeScript.</p>
+          <p class="links"><a href="https://github.com/INDAR-Beurre/beurre">Source code<span class="vh"> for beurre</span></a></p>
+        </li>
+        <li id="forgeroom">
+          <h3>ForgeRoom</h3>
+          <p>A desktop workspace for AI-assisted development, made with Tauri 2 and SvelteKit.</p>
+          <p class="links"><a href="https://github.com/INDAR-Beurre/ForgeRoom">Source code<span class="vh"> for ForgeRoom</span></a></p>
+        </li>
+        <li id="qwen-bridge">
+          <h3>qwen-bridge</h3>
+          <p>An OpenAI-compatible API for Qwen models.</p>
+          <p class="links"><a href="https://qwen-bridge.netlify.app/">Live site<span class="vh"> for qwen-bridge</span></a> <a href="https://github.com/INDAR-Beurre/qwen-bridge">Source code<span class="vh"> for qwen-bridge</span></a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="foot">
+  <div class="wrap">
+    <p>You can reach me on GitHub.</p>
+    <p class="links"><a class="solid" href="https://github.com/INDAR-Beurre">INDAR-Beurre on GitHub</a></p>
+    <p class="made">This page sets no cookies, runs no trackers and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
