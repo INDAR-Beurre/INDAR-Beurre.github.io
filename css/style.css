@@ -79,7 +79,7 @@ kbd { font: inherit; }
   display: grid;
   gap: 32px;
 }
-.portrait { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 20%; border-radius: 28px; order: -1; }
+.portrait { width: min(78%, 300px); aspect-ratio: 1; object-fit: cover; object-position: 50% 20%; border-radius: 50%; order: -1; outline: 1px solid rgb(128 128 128 / .35); outline-offset: -1px; }
 h1, .statement { font-size: clamp(2rem, 1.3rem + 2.75vw, 3.75rem); line-height: 1.08; letter-spacing: -.025em; }
 .statement { max-width: 17em; text-wrap: balance; }
 .more { margin-top: 24px; color: var(--soft); font-size: 1.25rem; max-width: 24em; }
@@ -127,7 +127,7 @@ h1, .statement { font-size: clamp(2rem, 1.3rem + 2.75vw, 3.75rem); line-height: 
 
 @media (min-width: 900px) {
   .hero { grid-template-columns: 1fr minmax(0, 42%); gap: 56px; align-items: center; padding-top: 84px; padding-bottom: 170px; }
-  .portrait { order: 0; aspect-ratio: auto; height: min(76vh, 780px); min-height: 480px; object-position: 50% 30%; border-radius: 36px; }
+  .portrait { order: 0; width: min(100%, 420px); aspect-ratio: 4 / 5; justify-self: center; object-position: 50% 30%; border-radius: 210px 210px 32px 32px; }
   .band { padding-block: 104px 216px; }
   .rest { padding-bottom: 96px; }
   .band .wrap { gap: 56px; }
