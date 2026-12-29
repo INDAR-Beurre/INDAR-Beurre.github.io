@@ -83,6 +83,7 @@ kbd { font: inherit; }
 h1, .statement { font-size: clamp(2rem, 1.3rem + 2.75vw, 3.75rem); line-height: 1.08; letter-spacing: -.025em; }
 .statement { max-width: 17em; text-wrap: balance; }
 .more { margin-top: 24px; color: var(--soft); font-size: 1.25rem; max-width: 24em; }
+.hero .made { margin-top: 18px; }
 .hero .links { margin-top: 28px; }
 
 /* Bands: flat colour, dissolving into the one above through an ordered dither */
