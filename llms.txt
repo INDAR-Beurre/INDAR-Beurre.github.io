@@ -1,0 +1,47 @@
+# Alexandre Galke (xBeurre)
+
+Base URL: https://xbeurre.github.io/
+
+> Independent software developer building small, fast, privacy-first apps for Linux, Android, macOS, and Windows in Rust, Kotlin, and TypeScript.
+
+### About
+- Name: Alexandre Galke (GitHub handle: `xBeurre`)
+- Location: Germany (Maintal, near Frankfurt)
+- Primary stack: Rust, Kotlin, TypeScript, Java, GTK 3 / WebKitGTK, Jetpack Compose, Tauri 2, Bun, Wayland (`wlr-layer-shell`)
+- Languages spoken: French (C1), German (C1), English (B2), basic Russian
+- Philosophy: Local-first software that starts quickly, stays light on memory, sets no cookies, runs no trackers, and requires no accounts.
+- Contact & Profiles: [GitHub (@xBeurre)](https://github.com/xBeurre), [YouTube (@MindBlownFactDaily)](https://www.youtube.com/@MindBlownFactDaily)
+
+## Machine-Readable Endpoints
+- [Full Site Dossier (llms-full.txt)](https://xbeurre.github.io/llms-full.txt): Single-file Markdown reference containing the complete bio, all GitHub Pages sites, project architectures, versions, platforms, and caveats.
+- [Homepage Markdown Mirror](https://xbeurre.github.io/index.html.md): Clean Markdown version of the root landing page without HTML boilerplate.
+- [Structured Project Catalog (JSON)](https://xbeurre.github.io/projects.json): Machine-readable JSON dataset of author profile, GitHub Pages sites, and software projects with versions, licenses, stacks, and URLs.
+- [AI Resource Catalog](https://xbeurre.github.io/.well-known/ai-catalog.json): Read-only discovery manifest cataloging all `llms.txt`, `llms-full.txt`, Markdown mirrors, feeds, and sitemaps on this domain.
+- [Atom Feed](https://xbeurre.github.io/feed.xml): Atom 1.0 feed of Alexandre Galke's GitHub Pages sites and software releases.
+- [JSON Feed](https://xbeurre.github.io/feed.json): JSON Feed 1.1 mirror of projects and releases.
+- [XML Sitemap](https://xbeurre.github.io/sitemap.xml): Sitemap indexing the root site and project sub-sites.
+- [Robots Policy](https://xbeurre.github.io/robots.txt): Crawler rules explicitly permitting search engines, AI search bots, retrieval agents, and model crawlers.
+
+## GitHub Pages Sites
+- [Main Portfolio](https://xbeurre.github.io/): Personal landing page showcasing Dynamite Island, Rill, ColorOS 17 for Gboard, Hörraum, Prism, VoxForge, beurre, ForgeRoom, and qwen-bridge.
+- [Hörraum Website](https://xbeurre.github.io/hoerraum/): German landing page and APK download for Hörraum v2.6, an independent Android podcast player for F.A.Z. shows, FAZ+, and custom RSS feeds. ([llms.txt](https://xbeurre.github.io/hoerraum/llms.txt) | [llms-full.txt](https://xbeurre.github.io/hoerraum/llms-full.txt))
+- [Rill Website](https://xbeurre.github.io/Rill/): Product site, release lookup, build-from-source instructions, and 20 light/dark screenshots for Rill v1.1.0, a native Linux browser built with Rust, GTK 3, and WebKitGTK. ([llms.txt](https://xbeurre.github.io/Rill/llms.txt) | [llms-full.txt](https://xbeurre.github.io/Rill/llms-full.txt))
+- [The Curiosity Observatory](https://xbeurre.github.io/observatory/): Interactive Three.js 3D portfolio featuring detailed case files for VoxForge, Rill, Dynamite Island, Beurre, ModelBench, and MindBlown Facts. ([llms.txt](https://xbeurre.github.io/observatory/llms.txt) | [llms-full.txt](https://xbeurre.github.io/observatory/llms-full.txt))
+- [RSS Scraper M3 PWA](https://xbeurre.github.io/rss-reader-m3-pwa/): Installable offline-first Material You 3 Expressive RSS reader web app with IndexedDB storage, OPML import/export, and optional BYOK OpenAI summarization. ([llms.txt](https://xbeurre.github.io/rss-reader-m3-pwa/llms.txt) | [llms-full.txt](https://xbeurre.github.io/rss-reader-m3-pwa/llms-full.txt))
+
+## Featured Projects
+- [Dynamite Island](https://github.com/xBeurre/dynamite-island): Dynamic Island panel for the MangoWM Wayland compositor written in pure Rust and `wlr-layer-shell` (~36.39 MB peak RSS, no GTK/Qt in the island, GPL-3.0). Combines app launcher, music, control centre, calendar, wallpapers, themes, power menu, clipboard, and hold-to-speak dictation.
+- [Rill](https://github.com/xBeurre/Rill): Quiet native web browser for Linux in Rust, GTK 3, and WebKitGTK 4.1 (v1.1.0, MIT). No bundled Chromium, no account, no telemetry; features vertical or top tabs, Spaces, 15,775 EasyList + EasyPrivacy rules, and 10-minute idle tab sleep.
+- [ColorOS 17 for Gboard](https://github.com/xBeurre/coloros17-gboard): Unofficial Java Morphe patch for Gboard 18.8.3 on Android (v2.0.2, GPL-3.0) adding ColorOS 17 UI, Liquid Glass keys, and offline Rambler voice typing in German, French, and English.
+- [Hörraum](https://github.com/xBeurre/hoerraum): Open-source Android 8+ podcast player in Kotlin, Jetpack Compose, and Media3 (v2.6, Apache-2.0). Curated F.A.Z. catalogue, publisher-hosted FAZ+ access, custom RSS feeds, offline downloads, timed transcripts, Voice Boost, Android Auto, and 10 interface languages. Not affiliated with F.A.Z.
+- [Prism](https://github.com/xBeurre/Prism): Kotlin Android app (v1.7, MIT) that sends one question to ChatGPT, Claude, and Gemini in parallel to compare answers side by side.
+- [VoxForge](https://github.com/xBeurre/voxforge): Local push-to-talk dictation app for macOS 11+ and Windows 10/11 built with Tauri 2, Rust, React 19, and `whisper.cpp` (v1.0.0, MIT).
+- [beurre](https://github.com/xBeurre/beurre): Fast agentic coding CLI harness built on Bun and TypeScript (MIT) with mid-turn interactive steering, live reasoning telemetry, and OpenAI-compatible multi-model relay gateway integration.
+- [ForgeRoom](https://github.com/xBeurre/ForgeRoom): Desktop workspace for AI-assisted development built with Tauri 2, SvelteKit, Rust, and TypeScript (v0.2.0).
+- [qwen-bridge](https://github.com/xBeurre/qwen-bridge): OpenAI-compatible Node.js API bridge exposing Qwen models via the official Qwen Code CLI or Alibaba Cloud Model Studio ([Live site](https://qwen-bridge.netlify.app/)).
+- [ModelBench](https://github.com/xBeurre/modelbench): Next.js 14 App Router hub for uploading LLM-generated web projects, hosting them on GitHub, blind-scoring them with Groq or xAI Grok judges, and ranking models on a prompt-grouped leaderboard.
+
+## Optional
+- [Bac de Français 2026 Study Site](https://xbeurre.github.io/bac-francais-2026-complet/): French literature oral exam methodology and 20 linear text analyses in French. ([llms.txt](https://xbeurre.github.io/bac-francais-2026-complet/llms.txt))
+- [Rill Screenshots Gallery](https://xbeurre.github.io/Rill/screenshots.html): Twenty light and dark desktop captures of Rill on Linux. ([Markdown](https://xbeurre.github.io/Rill/screenshots.html.md))
+- [MindBlown Facts on YouTube](https://www.youtube.com/@MindBlownFactDaily): Daily science and psychology Shorts covering space, the body, and the brain.

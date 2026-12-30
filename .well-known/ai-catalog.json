@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0",
+  "name": "Alexandre Galke (xBeurre) — GitHub Pages Discovery Catalog",
+  "description": "Read-only machine-readable discovery index of Alexandre Galke's static GitHub Pages sites, software documentation, Markdown mirrors, JSON catalogs, and syndication feeds.",
+  "publisher": {
+    "name": "Alexandre Galke",
+    "handle": "xBeurre",
+    "url": "https://xbeurre.github.io/",
+    "sameAs": [
+      "https://github.com/xBeurre",
+      "https://www.youtube.com/@MindBlownFactDaily"
+    ]
+  },
+  "updated": "2026-12-30",
+  "contentSignals": {
+    "search": true,
+    "aiInput": true,
+    "aiTrain": true
+  },
+  "rootEndpoints": {
+    "llmsTxt": "https://xbeurre.github.io/llms.txt",
+    "llmsFullTxt": "https://xbeurre.github.io/llms-full.txt",
+    "markdownMirror": "https://xbeurre.github.io/index.html.md",
+    "projectsJson": "https://xbeurre.github.io/projects.json",
+    "atomFeed": "https://xbeurre.github.io/feed.xml",
+    "jsonFeed": "https://xbeurre.github.io/feed.json",
+    "sitemap": "https://xbeurre.github.io/sitemap.xml",
+    "robots": "https://xbeurre.github.io/robots.txt"
+  },
+  "sites": [
+    {
+      "id": "main",
+      "name": "Alexandre Galke — Personal Site",
+      "url": "https://xbeurre.github.io/",
+      "language": "en",
+      "llmsTxt": "https://xbeurre.github.io/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/index.html.md",
+      "sitemap": "https://xbeurre.github.io/sitemap.xml",
+      "repository": "https://github.com/xBeurre/xBeurre.github.io"
+    },
+    {
+      "id": "hoerraum",
+      "name": "Hörraum — Android Podcast Player",
+      "url": "https://xbeurre.github.io/hoerraum/",
+      "language": "de",
+      "llmsTxt": "https://xbeurre.github.io/hoerraum/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/hoerraum/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/hoerraum/index.html.md",
+      "sitemap": "https://xbeurre.github.io/hoerraum/sitemap.xml",
+      "repository": "https://github.com/xBeurre/hoerraum"
+    },
+    {
+      "id": "rill",
+      "name": "Rill — Quiet Linux Web Browser",
+      "url": "https://xbeurre.github.io/Rill/",
+      "language": "en",
+      "llmsTxt": "https://xbeurre.github.io/Rill/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/Rill/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/Rill/index.html.md",
+      "sitemap": "https://xbeurre.github.io/Rill/sitemap.xml",
+      "repository": "https://github.com/xBeurre/Rill"
+    },
+    {
+      "id": "observatory",
+      "name": "The Curiosity Observatory — 3D Portfolio",
+      "url": "https://xbeurre.github.io/observatory/",
+      "language": "en",
+      "llmsTxt": "https://xbeurre.github.io/observatory/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/observatory/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/observatory/index.html.md",
+      "sitemap": "https://xbeurre.github.io/observatory/sitemap.xml",
+      "repository": "https://github.com/xBeurre/observatory"
+    },
+    {
+      "id": "rss-reader-m3-pwa",
+      "name": "RSS Scraper — Material You 3 Expressive PWA",
+      "url": "https://xbeurre.github.io/rss-reader-m3-pwa/",
+      "language": "en",
+      "llmsTxt": "https://xbeurre.github.io/rss-reader-m3-pwa/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/rss-reader-m3-pwa/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/rss-reader-m3-pwa/index.html.md",
+      "sitemap": "https://xbeurre.github.io/rss-reader-m3-pwa/sitemap.xml",
+      "repository": "https://github.com/xBeurre/rss-reader-m3-pwa"
+    },
+    {
+      "id": "bac-francais-2026-complet",
+      "name": "Bac de Français 2026 — Méthodologie & Analyses",
+      "url": "https://xbeurre.github.io/bac-francais-2026-complet/",
+      "language": "fr",
+      "llmsTxt": "https://xbeurre.github.io/bac-francais-2026-complet/llms.txt",
+      "sitemap": "https://xbeurre.github.io/bac-francais-2026-complet/sitemap.xml",
+      "repository": "https://github.com/xBeurre/bac-francais-2026-complet"
+    }
+  ]
+}

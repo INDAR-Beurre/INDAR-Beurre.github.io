@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "1.0",
+  "updated": "2026-12-30",
+  "author": {
+    "name": "Alexandre Galke",
+    "handle": "xBeurre",
+    "location": "Maintal, Germany",
+    "bio": "I build small, fast apps for Linux and Android, mostly in Rust, Kotlin and TypeScript.",
+    "languages": ["fr", "de", "en", "ru"],
+    "interests": [
+      "Linux desktop customisation",
+      "Rust",
+      "Kotlin",
+      "TypeScript",
+      "AI agents",
+      "Game development",
+      "Space",
+      "Psychology",
+      "Football"
+    ],
+    "url": "https://xbeurre.github.io/",
+    "sameAs": [
+      "https://github.com/xBeurre",
+      "https://www.youtube.com/@MindBlownFactDaily"
+    ]
+  },
+  "pages": [
+    {
+      "slug": "main",
+      "name": "Alexandre Galke",
+      "url": "https://xbeurre.github.io/",
+      "language": "en",
+      "llmsTxt": "https://xbeurre.github.io/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/index.html.md",
+      "sitemap": "https://xbeurre.github.io/sitemap.xml"
+    },
+    {
+      "slug": "hoerraum",
+      "name": "Hörraum",
+      "url": "https://xbeurre.github.io/hoerraum/",
+      "language": "de",
+      "llmsTxt": "https://xbeurre.github.io/hoerraum/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/hoerraum/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/hoerraum/index.html.md",
+      "sitemap": "https://xbeurre.github.io/hoerraum/sitemap.xml"
+    },
+    {
+      "slug": "rill",
+      "name": "Rill",
+      "url": "https://xbeurre.github.io/Rill/",
+      "language": "en",
+      "llmsTxt": "https://xbeurre.github.io/Rill/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/Rill/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/Rill/index.html.md",
+      "sitemap": "https://xbeurre.github.io/Rill/sitemap.xml"
+    },
+    {
+      "slug": "observatory",
+      "name": "The Curiosity Observatory",
+      "url": "https://xbeurre.github.io/observatory/",
+      "language": "en",
+      "llmsTxt": "https://xbeurre.github.io/observatory/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/observatory/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/observatory/index.html.md",
+      "sitemap": "https://xbeurre.github.io/observatory/sitemap.xml"
+    },
+    {
+      "slug": "rss-reader-m3-pwa",
+      "name": "RSS Scraper (Material You 3 Expressive PWA)",
+      "url": "https://xbeurre.github.io/rss-reader-m3-pwa/",
+      "language": "en",
+      "llmsTxt": "https://xbeurre.github.io/rss-reader-m3-pwa/llms.txt",
+      "llmsFullTxt": "https://xbeurre.github.io/rss-reader-m3-pwa/llms-full.txt",
+      "markdown": "https://xbeurre.github.io/rss-reader-m3-pwa/index.html.md",
+      "sitemap": "https://xbeurre.github.io/rss-reader-m3-pwa/sitemap.xml"
+    },
+    {
+      "slug": "bac-francais-2026-complet",
+      "name": "Bac de Français 2026",
+      "url": "https://xbeurre.github.io/bac-francais-2026-complet/",
+      "language": "fr",
+      "llmsTxt": "https://xbeurre.github.io/bac-francais-2026-complet/llms.txt",
+      "sitemap": "https://xbeurre.github.io/bac-francais-2026-complet/sitemap.xml"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "dynamite-island",
+      "name": "Dynamite Island",
+      "category": "DesktopUtility",
+      "summary": "Dynamic Island for the MangoWM Wayland compositor written in pure Rust and wlr-layer-shell (~36.39 MB peak RSS).",
+      "stack": ["Rust", "Wayland", "wlr-layer-shell", "D-Bus"],
+      "platforms": ["Linux (MangoWM)"],
+      "license": "GPL-3.0",
+      "latestVersion": null,
+      "website": "https://xbeurre.github.io/#dynamite-island",
+      "repository": "https://github.com/xBeurre/dynamite-island"
+    },
+    {
+      "slug": "rill",
+      "name": "Rill",
+      "category": "BrowserApplication",
+      "summary": "Small, fast, quiet web browser for Linux built with Rust, GTK 3, and WebKitGTK 4.1. No bundled Chromium, no account, no telemetry.",
+      "stack": ["Rust", "GTK 3", "WebKitGTK 4.1", "SQLite"],
+      "platforms": ["Linux"],
+      "license": "MIT",
+      "latestVersion": "1.1.0",
+      "website": "https://xbeurre.github.io/Rill/",
+      "repository": "https://github.com/xBeurre/Rill",
+      "releaseUrl": "https://github.com/xBeurre/Rill/releases/tag/v1.1.0"
+    },
+    {
+      "slug": "coloros17-gboard",
+      "name": "ColorOS 17 for Gboard",
+      "category": "MobileApplication",
+      "summary": "Unofficial Morphe patch bringing ColorOS 17 UI, Liquid Glass keys, and offline Rambler voice typing (DE/FR/EN) to Gboard 18.8.3.",
+      "stack": ["Java", "Morphe"],
+      "platforms": ["Android"],
+      "license": "GPL-3.0",
+      "latestVersion": "2.0.2",
+      "website": "https://xbeurre.github.io/#coloros17-gboard",
+      "repository": "https://github.com/xBeurre/coloros17-gboard",
+      "releaseUrl": "https://github.com/xBeurre/coloros17-gboard/releases/tag/v2.0.2"
+    },
+    {
+      "slug": "hoerraum",
+      "name": "Hörraum",
+      "category": "MultimediaApplication",
+      "summary": "Independent open-source Android podcast player with curated F.A.Z. catalogue, FAZ+ access, custom RSS feeds, offline playback, timed transcripts, Voice Boost, and Android Auto.",
+      "stack": ["Kotlin", "Jetpack Compose", "Material 3", "Media3"],
+      "platforms": ["Android 8+"],
+      "license": "Apache-2.0",
+      "latestVersion": "2.6",
+      "website": "https://xbeurre.github.io/hoerraum/",
+      "repository": "https://github.com/xBeurre/hoerraum",
+      "releaseUrl": "https://github.com/xBeurre/hoerraum/releases/tag/v2.6"
+    },
+    {
+      "slug": "prism",
+      "name": "Prism",
+      "category": "MobileApplication",
+      "summary": "Android app comparing ChatGPT, Claude, and Gemini responses to the same question side by side.",
+      "stack": ["Kotlin", "Android"],
+      "platforms": ["Android"],
+      "license": "MIT",
+      "latestVersion": "1.7",
+      "website": "https://xbeurre.github.io/#prism",
+      "repository": "https://github.com/xBeurre/Prism",
+      "releaseUrl": "https://github.com/xBeurre/Prism/releases/tag/v1.7"
+    },
+    {
+      "slug": "voxforge",
+      "name": "VoxForge",
+      "category": "ProductivityApplication",
+      "summary": "Privacy-first push-to-talk dictation for macOS and Windows powered by local Whisper transcription.",
+      "stack": ["Tauri 2", "Rust", "React 19", "TypeScript", "whisper.cpp"],
+      "platforms": ["macOS", "Windows"],
+      "license": "MIT",
+      "latestVersion": "1.0.0",
+      "website": "https://xbeurre.github.io/#voxforge",
+      "repository": "https://github.com/xBeurre/voxforge",
+      "releaseUrl": "https://github.com/xBeurre/voxforge/releases/tag/v1.0.0"
+    },
+    {
+      "slug": "beurre",
+      "name": "beurre",
+      "category": "DeveloperApplication",
+      "summary": "Fast terminal coding agent harness built on Bun in TypeScript with interactive mid-turn steering and multi-model relay gateway support.",
+      "stack": ["TypeScript", "Bun"],
+      "platforms": ["Linux", "macOS", "Windows"],
+      "license": "MIT",
+      "latestVersion": null,
+      "website": "https://relay-gw.pages.dev",
+      "repository": "https://github.com/xBeurre/beurre"
+    },
+    {
+      "slug": "forgeroom",
+      "name": "ForgeRoom",
+      "category": "DeveloperApplication",
+      "summary": "Desktop workspace for AI-assisted software development built with Tauri 2, SvelteKit, Rust, and TypeScript.",
+      "stack": ["Tauri 2", "Rust", "SvelteKit", "TypeScript"],
+      "platforms": ["Desktop"],
+      "license": null,
+      "latestVersion": "0.2.0",
+      "website": "https://xbeurre.github.io/#forgeroom",
+      "repository": "https://github.com/xBeurre/ForgeRoom",
+      "releaseUrl": "https://github.com/xBeurre/ForgeRoom/releases/tag/v0.2.0"
+    },
+    {
+      "slug": "qwen-bridge",
+      "name": "qwen-bridge",
+      "category": "DeveloperApplication",
+      "summary": "OpenAI-compatible Node.js API bridge for Qwen models via the official Qwen Code CLI or Alibaba Cloud Model Studio.",
+      "stack": ["Node.js", "JavaScript"],
+      "platforms": ["Cross-platform"],
+      "license": null,
+      "latestVersion": null,
+      "website": "https://qwen-bridge.netlify.app/",
+      "repository": "https://github.com/xBeurre/qwen-bridge"
+    },
+    {
+      "slug": "modelbench",
+      "name": "ModelBench",
+      "category": "DeveloperApplication",
+      "summary": "Automated AI judging and GitHub hosting hub for comparing LLM-generated web projects on a blind-scored leaderboard.",
+      "stack": ["Next.js 14", "TypeScript", "Tailwind CSS"],
+      "platforms": ["Web"],
+      "license": null,
+      "latestVersion": null,
+      "website": "https://xbeurre.github.io/observatory/",
+      "repository": "https://github.com/xBeurre/modelbench"
+    },
+    {
+      "slug": "rss-reader-m3-pwa",
+      "name": "RSS Scraper M3 PWA",
+      "category": "WebApplication",
+      "summary": "Offline-first Material You 3 Expressive RSS reader PWA with IndexedDB storage, OPML import/export, and optional OpenAI summarization.",
+      "stack": ["HTML", "CSS", "JavaScript", "Service Worker", "IndexedDB"],
+      "platforms": ["Web", "Android PWA"],
+      "license": "MIT",
+      "latestVersion": null,
+      "website": "https://xbeurre.github.io/rss-reader-m3-pwa/",
+      "repository": "https://github.com/xBeurre/rss-reader-m3-pwa"
+    }
+  ]
+}

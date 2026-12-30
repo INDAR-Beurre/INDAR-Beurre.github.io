@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Alexandre Galke (xBeurre) — Projects &amp; Releases</title>
+  <subtitle>Small, fast, privacy-first apps for Linux, Android, macOS, and Windows in Rust, Kotlin, and TypeScript.</subtitle>
+  <id>https://xbeurre.github.io/</id>
+  <link href="https://xbeurre.github.io/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://xbeurre.github.io/" rel="alternate" type="text/html"/>
+  <link href="https://xbeurre.github.io/llms.txt" rel="describedby" type="text/plain"/>
+  <updated>2026-12-30T15:05:38Z</updated>
+  <author>
+    <name>Alexandre Galke</name>
+    <uri>https://github.com/xBeurre</uri>
+  </author>
+
+  <entry>
+    <title>Hörraum v2.6 — Android Podcast Player</title>
+    <id>https://xbeurre.github.io/hoerraum/#v2.6</id>
+    <link href="https://xbeurre.github.io/hoerraum/" rel="alternate" type="text/html"/>
+    <updated>2026-12-30T15:05:38Z</updated>
+    <summary>Open-source Kotlin and Jetpack Compose podcast player for Android 8+ with a curated F.A.Z. catalogue, FAZ+ support, custom RSS feeds, offline downloads, timed transcripts, Voice Boost, Android Auto, and 10 languages.</summary>
+  </entry>
+
+  <entry>
+    <title>beurre — Terminal Agentic Coding Harness</title>
+    <id>https://github.com/xBeurre/beurre</id>
+    <link href="https://github.com/xBeurre/beurre" rel="alternate" type="text/html"/>
+    <updated>2026-12-29T20:32:32Z</updated>
+    <summary>Fast TypeScript and Bun CLI coding agent with mid-turn interactive steering, live reasoning telemetry, and multi-model relay gateway integration.</summary>
+  </entry>
+
+  <entry>
+    <title>ColorOS 17 for Gboard v2.0.2</title>
+    <id>https://github.com/xBeurre/coloros17-gboard#v2.0.2</id>
+    <link href="https://github.com/xBeurre/coloros17-gboard" rel="alternate" type="text/html"/>
+    <updated>2026-12-28T09:00:14Z</updated>
+    <summary>Unofficial Morphe patch bringing ColorOS 17 UI, Liquid Glass keys, and offline Rambler voice typing in German, French, and English to Gboard 18.8.3.</summary>
+  </entry>
+
+  <entry>
+    <title>Dynamite Island — Dynamic Island for MangoWM</title>
+    <id>https://github.com/xBeurre/dynamite-island</id>
+    <link href="https://github.com/xBeurre/dynamite-island" rel="alternate" type="text/html"/>
+    <updated>2026-12-27T13:07:06Z</updated>
+    <summary>Pure Rust and wlr-layer-shell Dynamic Island for the MangoWM Wayland compositor (~36.39 MB peak RSS) with launcher, music, control centre, calendar, wallpapers, themes, power menu, and clipboard.</summary>
+  </entry>
+
+  <entry>
+    <title>Prism v1.7 — Side-by-Side AI Comparison for Android</title>
+    <id>https://github.com/xBeurre/Prism#v1.7</id>
+    <link href="https://github.com/xBeurre/Prism" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T10:44:11Z</updated>
+    <summary>Kotlin Android app asking ChatGPT, Claude, and Gemini the same question in parallel to compare answers on one screen.</summary>
+  </entry>
+
+  <entry>
+    <title>The Curiosity Observatory — 3D Portfolio</title>
+    <id>https://xbeurre.github.io/observatory/</id>
+    <link href="https://xbeurre.github.io/observatory/" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T16:07:32Z</updated>
+    <summary>Interactive Three.js 3D portfolio featuring detailed case files for VoxForge, Rill, Dynamite Island, Beurre, ModelBench, and MindBlown Facts.</summary>
+  </entry>
+
+  <entry>
+    <title>Rill v1.1.0 — Quiet Native Web Browser for Linux</title>
+    <id>https://xbeurre.github.io/Rill/#v1.1.0</id>
+    <link href="https://xbeurre.github.io/Rill/" rel="alternate" type="text/html"/>
+    <updated>2026-11-28T12:26:33Z</updated>
+    <summary>Native Linux browser built with Rust, GTK 3, and WebKitGTK 4.1. Features vertical and top tabs, Spaces, 15,775 EasyList and EasyPrivacy rules, and automatic idle tab sleep with no bundled Chromium or telemetry.</summary>
+  </entry>
+
+  <entry>
+    <title>ForgeRoom v0.2.0 — Desktop Workspace for AI-Assisted Development</title>
+    <id>https://github.com/xBeurre/ForgeRoom#v0.2.0</id>
+    <link href="https://github.com/xBeurre/ForgeRoom" rel="alternate" type="text/html"/>
+    <updated>2026-07-26T07:35:55Z</updated>
+    <summary>Desktop workspace for AI-assisted software development built with Tauri 2, SvelteKit, Rust, and TypeScript.</summary>
+  </entry>
+
+  <entry>
+    <title>VoxForge v1.0.0 — Local Push-to-Talk Dictation</title>
+    <id>https://github.com/xBeurre/voxforge#v1.0.0</id>
+    <link href="https://github.com/xBeurre/voxforge" rel="alternate" type="text/html"/>
+    <updated>2026-06-05T08:15:20Z</updated>
+    <summary>Privacy-first push-to-talk Whisper dictation for macOS and Windows built with Tauri 2, Rust, and whisper.cpp.</summary>
+  </entry>
+
+  <entry>
+    <title>RSS Scraper — Material You 3 Expressive PWA</title>
+    <id>https://xbeurre.github.io/rss-reader-m3-pwa/</id>
+    <link href="https://xbeurre.github.io/rss-reader-m3-pwa/" rel="alternate" type="text/html"/>
+    <updated>2026-05-31T14:11:50Z</updated>
+    <summary>Offline-first installable RSS reader PWA with Material You 3 Expressive styling, IndexedDB storage, OPML import/export, and optional BYOK OpenAI summarization.</summary>
+  </entry>
+</feed>

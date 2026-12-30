@@ -1,0 +1,147 @@
+# Robots and AI Agent Discovery Policy for https://xbeurre.github.io/
+# All search engines, AI search bots, retrieval agents, and research crawlers are welcome.
+#
+# Machine-readable entry points:
+#   LLMs directory:     https://xbeurre.github.io/llms.txt
+#   Full text dossier:  https://xbeurre.github.io/llms-full.txt
+#   Well-known mirror:  https://xbeurre.github.io/.well-known/llms.txt
+#   AI resource catalog:https://xbeurre.github.io/.well-known/ai-catalog.json
+#   Structured JSON:    https://xbeurre.github.io/projects.json
+#   Atom / JSON feeds:  https://xbeurre.github.io/feed.xml | https://xbeurre.github.io/feed.json
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+# OpenAI
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Apple
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Microsoft / Bing
+User-agent: Bingbot
+Allow: /
+
+User-agent: bingpreview
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# Meta
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+# Amazon, Mistral, DeepSeek, Cohere, AI Search & Research Crawlers
+User-agent: Amazonbot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: cohere-training-data-crawler
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: ExaBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: PhindBot
+Allow: /
+
+User-agent: Kagi-Fetcher
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: Timpibot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: Ai2Bot-Dolma
+Allow: /
+
+User-agent: Manus-User
+Allow: /
+
+Sitemap: https://xbeurre.github.io/sitemap.xml
+Sitemap: https://xbeurre.github.io/hoerraum/sitemap.xml
+Sitemap: https://xbeurre.github.io/Rill/sitemap.xml
+Sitemap: https://xbeurre.github.io/observatory/sitemap.xml
+Sitemap: https://xbeurre.github.io/rss-reader-m3-pwa/sitemap.xml
+Sitemap: https://xbeurre.github.io/bac-francais-2026-complet/sitemap.xml

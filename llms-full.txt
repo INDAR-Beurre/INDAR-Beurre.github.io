@@ -1,0 +1,155 @@
+# Alexandre Galke (xBeurre) — Complete Reference
+
+Canonical URL: https://xbeurre.github.io/
+GitHub: https://github.com/xBeurre
+YouTube: https://www.youtube.com/@MindBlownFactDaily
+Last updated: 2026-12-30
+
+> Alexandre Galke (`xBeurre`) is a software developer based in Maintal, Germany, building small, fast, local-first applications for Linux, Android, macOS, and Windows in Rust, Kotlin, TypeScript, and Java.
+
+---
+
+## Profile & Engineering Philosophy
+
+- **Name**: Alexandre Galke
+- **Handle**: `xBeurre` (formerly `INDAR-Beurre`)
+- **Location**: Maintal, Germany (near Frankfurt)
+- **Languages**: French (C1), German (C1), English (B2), some Russian
+- **Interests**: Fast native software, Linux desktop customisation (Wayland / MangoWM), Android apps, AI agents and coding tools, game development, space, psychology, football.
+- **Privacy & Design Stance**: Software should start quickly, stay light on RAM, keep user data on-device, require no mandatory account, and avoid trackers or cookies. All `xbeurre.github.io` static pages set no cookies, load no third-party trackers, and host assets locally.
+
+---
+
+## Live GitHub Pages Sites
+
+| Site | URL | Language | Machine-Readable Index |
+| :--- | :--- | :--- | :--- |
+| Main Personal Site | https://xbeurre.github.io/ | English | https://xbeurre.github.io/llms.txt |
+| Hörraum (Android Podcast Player) | https://xbeurre.github.io/hoerraum/ | German | https://xbeurre.github.io/hoerraum/llms.txt |
+| Rill (Native Linux Browser) | https://xbeurre.github.io/Rill/ | English | https://xbeurre.github.io/Rill/llms.txt |
+| The Curiosity Observatory (3D Portfolio) | https://xbeurre.github.io/observatory/ | English | https://xbeurre.github.io/observatory/llms.txt |
+| RSS Scraper (Material You 3 PWA) | https://xbeurre.github.io/rss-reader-m3-pwa/ | English | https://xbeurre.github.io/rss-reader-m3-pwa/llms.txt |
+| Bac de Français 2026 (Study Guide) | https://xbeurre.github.io/bac-francais-2026-complet/ | French | https://xbeurre.github.io/bac-francais-2026-complet/llms.txt |
+
+---
+
+## Featured Software Projects
+
+### 1. Dynamite Island
+- **Repository**: https://github.com/xBeurre/dynamite-island
+- **Category**: Wayland desktop panel / Dynamic Island
+- **Platform**: Linux — specifically the MangoWM Wayland compositor (tested on MangoWM 0.18.3)
+- **Stack**: Rust, `wlr-layer-shell`, D-Bus, optional CLI helpers (`nmcli`, `wpctl`, `playerctl`, `cliphist`, `mmsg`), compact monochrome GTK 4 settings companion
+- **License**: GPL-3.0
+- **Summary**: Replaces the top bar of MangoWM with one solid black pill that expands into 8 wired views: app launcher, music, control centre (Wi-Fi, Bluetooth, brightness, volume, notifications, power, display scaler), calendar, wallpapers, themes, power/lock menu, and clipboard, plus hold-to-speak dictation.
+- **Measured Footprint**: ~36.39 MB peak RSS across eight panel transitions; single Rust binary with no GTK, Qt, or QML inside the island itself.
+
+### 2. Rill
+- **Website**: https://xbeurre.github.io/Rill/
+- **Screenshots**: https://xbeurre.github.io/Rill/screenshots.html
+- **Repository**: https://github.com/xBeurre/Rill
+- **Latest Release**: v1.1.0 (https://github.com/xBeurre/Rill/releases/tag/v1.1.0)
+- **Category**: Native Linux web browser
+- **Platform**: Linux (X11 Openbox and Wayland Sway tested; rolling Linux AppImage or build from source)
+- **Stack**: Rust, GTK 3, WebKitGTK 4.1, SQLite (XDG local profile), GStreamer system media plugins
+- **License**: MIT
+- **Summary**: A small, quiet web browser for Linux with zero bundled Chromium or Electron, no account prompt, and no telemetry.
+- **Key Features**:
+  - Two exclusive tab layouts: vertical sidebar (`Ctrl+S`) or top tab strip, plus pinned sites and named Spaces.
+  - Built-in native content blocker with 15,775 compiled EasyList + EasyPrivacy rules plus per-site element hiding.
+  - Omnibox (`Ctrl+L`) searching open tabs, bookmarks, history, and keyword shortcuts.
+  - Reading mode, link Peek previews, ephemeral private tabs, per-site permissions, automatic 10-minute idle tab sleep, and bookmark/history importer from six browsers.
+- **Known Caveats**: No Chrome Web Store or full WebExtensions API (no Bitwarden/1Password add-ons or passkeys; simple content scripts can be loaded manually). No DRM streaming. Single window organized with Spaces. Published v1.1.0 AppImage targets glibc 2.44+; older distros build from source via `CARGO_TARGET_DIR=target/rill cargo build --release --bin search`.
+- **Sub-site `llms.txt`**: https://xbeurre.github.io/Rill/llms.txt
+
+### 3. ColorOS 17 for Gboard
+- **Repository**: https://github.com/xBeurre/coloros17-gboard
+- **Latest Release**: v2.0.2 (https://github.com/xBeurre/coloros17-gboard/releases/tag/v2.0.2)
+- **Category**: Android keyboard patch
+- **Platform**: Android (targeting Gboard 18.8.3)
+- **Stack**: Java, Morphe patch framework
+- **License**: GPL-3.0
+- **Summary**: Unofficial Morphe patch bringing the ColorOS 17 keyboard interface and Liquid Glass keys (light and dark themes) to Gboard, plus Rambler offline voice typing in German, French, and English.
+
+### 4. Hörraum
+- **Website**: https://xbeurre.github.io/hoerraum/
+- **Repository**: https://github.com/xBeurre/hoerraum
+- **Latest Release**: v2.6 (https://github.com/xBeurre/hoerraum/releases/tag/v2.6)
+- **Direct APK**: https://github.com/xBeurre/hoerraum/releases/download/v2.6/Hoerraum-2.6.apk (44.6 MB, SHA-256: `358175487cf8108db2ba83583c36829bb699cdae383d1574aae1b59bbb9eb889`)
+- **Category**: Android podcast player
+- **Platform**: Android 8.0 and newer (with Android Auto and opt-in Google Cast support)
+- **Stack**: Kotlin, Jetpack Compose, Material 3, AndroidX Media3
+- **License**: Apache-2.0
+- **Summary**: Independent open-source podcast player built around a curated F.A.Z. (Frankfurter Allgemeine Zeitung) podcast catalogue, publisher-hosted FAZ+ sign-in, and custom RSS feeds or local audio files. Not affiliated with F.A.Z.
+- **Key Features**:
+  - Offline single or batch episode downloads with complete local deletion of audio, captions, temporary files, and image caches.
+  - Timed transcripts from public feeds plus optional on-device German transcription for imported audio; formatted offline shownotes with clickable timestamps.
+  - Voice Boost (speech-band emphasis, leveling, stereo side attenuation), silence skipping, 1x–2x playback speed, sleep timer, bookmarks, and swipe gestures.
+  - Dynamic cover-art, phone, or custom accent colours; Liquid Glass or classic player UI; 10 interface languages.
+  - Privacy: No Hörraum account and no backend server. Subscriptions, downloads, history, and bookmarks remain local on the device. Google Cast stays off until the user taps the speaker icon.
+- **Sub-site `llms.txt`**: https://xbeurre.github.io/hoerraum/llms.txt
+
+### 5. Prism
+- **Repository**: https://github.com/xBeurre/Prism
+- **Latest Release**: v1.7 (https://github.com/xBeurre/Prism/releases/tag/v1.7)
+- **Category**: Android multi-LLM comparison app
+- **Platform**: Android
+- **Stack**: Kotlin, MaterialGlass UI
+- **License**: MIT
+- **Summary**: Android app that sends the same prompt to ChatGPT, Claude, and Gemini in parallel so answers can be compared side by side on one screen.
+
+### 6. VoxForge
+- **Repository**: https://github.com/xBeurre/voxforge
+- **Latest Release**: v1.0.0 (https://github.com/xBeurre/voxforge/releases/tag/v1.0.0)
+- **Category**: Local desktop voice dictation
+- **Platform**: macOS 11+ (Intel & Apple Silicon) and Windows 10/11 (unsigned builds)
+- **Stack**: Tauri 2, Rust, React 19, TypeScript, `whisper.cpp` (`whisper-rs`), SQLite
+- **License**: MIT
+- **Summary**: Privacy-first push-to-talk dictation tool. Hold a shortcut, speak, release, and locally transcribed Whisper text is injected into whichever application has focus.
+
+### 7. beurre
+- **Repository**: https://github.com/xBeurre/beurre
+- **Homepage**: https://relay-gw.pages.dev
+- **Category**: Terminal agentic coding CLI harness
+- **Platform**: Cross-platform terminal (Bun runtime)
+- **Stack**: TypeScript, Bun, OpenAI-compatible multi-model relay gateway
+- **License**: MIT
+- **Summary**: Fast (<15 ms cold start on Bun) terminal coding agent with a responsive steering bar for mid-turn course corrections, sliding reasoning telemetry drawer, inline unified diffs, `/boost` self-correcting test loops, and live discovery across 50+ models through a single OpenAI-compatible relay boundary.
+
+### 8. ForgeRoom
+- **Repository**: https://github.com/xBeurre/ForgeRoom
+- **Latest Release**: v0.2.0 (https://github.com/xBeurre/ForgeRoom/releases/tag/v0.2.0)
+- **Category**: Desktop workspace for AI-assisted software development
+- **Platform**: Desktop (Tauri 2)
+- **Stack**: Tauri 2, Rust, SvelteKit, TypeScript
+- **Summary**: Native desktop workspace designed for AI-assisted development workflows.
+
+### 9. qwen-bridge
+- **Repository**: https://github.com/xBeurre/qwen-bridge
+- **Live Site**: https://qwen-bridge.netlify.app/
+- **Category**: Local / server OpenAI-compatible LLM gateway
+- **Stack**: Node.js, JavaScript
+- **Summary**: OpenAI-compatible API bridge exposing Qwen models via the official Qwen Code CLI or Alibaba Cloud Model Studio without consumer-web scraping.
+
+### 10. ModelBench
+- **Repository**: https://github.com/xBeurre/modelbench
+- **Category**: Automated LLM frontend judging and leaderboard hub
+- **Stack**: Next.js 14 (App Router), TypeScript, Tailwind CSS, OpenAI Node SDK, GitHub REST API (Groq and xAI Grok judges behind server-only API routes)
+- **Summary**: Upload single-file HTML or full Vite/Next.js projects generated by different models, deploy them via GitHub API, score them 1–10 blindly across design, code quality, and feature completeness, and compare models on prompt-grouped leaderboards.
+
+### 11. RSS Scraper (Material You 3 Expressive PWA)
+- **Website**: https://xbeurre.github.io/rss-reader-m3-pwa/
+- **Repository**: https://github.com/xBeurre/rss-reader-m3-pwa
+- **Category**: Offline-first Progressive Web App
+- **Stack**: Vanilla HTML/CSS/JS single-file PWA, Service Worker, IndexedDB, Material You 3 Expressive (`#006B5E` teal seed)
+- **License**: MIT
+- **Summary**: Installable RSS reader and website scraper PWA with 18 curated feeds, OPML import/export, configurable background refresh, local IndexedDB persistence, and optional user-supplied OpenAI API key (`gpt-4o-mini`) for article summaries and simplification.
+- **Sub-site `llms.txt`**: https://xbeurre.github.io/rss-reader-m3-pwa/llms.txt
+
+---
+
+## Creative & Educational Work
+
+- **MindBlown Facts** (https://www.youtube.com/@MindBlownFactDaily): Daily vertical science and psychology YouTube Shorts focusing on space, the human body, and the brain (running daily since 9 November 2026).
+- **The Curiosity Observatory** (https://xbeurre.github.io/observatory/): Hand-built Three.js 3D portfolio presenting six orbital specimens (VoxForge, Rill, Dynamite Island, Beurre, ModelBench, MindBlown Facts).
+- **Bac de Français 2026** (https://xbeurre.github.io/bac-francais-2026-complet/): Open French oral Baccalauréat methodology and 20 linear literary analyses.

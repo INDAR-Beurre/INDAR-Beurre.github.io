@@ -5,8 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Alexandre Galke</title>
 <meta name="description" content="I build small, fast apps for Linux and Android, mostly in Rust, Kotlin and TypeScript.">
+<meta name="author" content="Alexandre Galke">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://xbeurre.github.io/">
+<link rel="alternate" type="text/markdown" href="https://xbeurre.github.io/index.html.md" title="Markdown version">
+<link rel="alternate" type="text/plain" href="https://xbeurre.github.io/llms.txt" title="LLMs directory">
+<link rel="describedby" type="text/plain" href="https://xbeurre.github.io/llms.txt">
+<link rel="alternate" type="application/json" href="https://xbeurre.github.io/projects.json" title="Structured project catalog (JSON)">
+<link rel="alternate" type="application/atom+xml" href="https://xbeurre.github.io/feed.xml" title="Alexandre Galke — Projects &amp; Releases (Atom)">
+<link rel="alternate" type="application/feed+json" href="https://xbeurre.github.io/feed.json" title="Alexandre Galke — Projects &amp; Releases (JSON Feed)">
+<link rel="sitemap" type="application/xml" href="https://xbeurre.github.io/sitemap.xml">
+<link rel="me" href="https://github.com/xBeurre">
+<link rel="me" href="https://www.youtube.com/@MindBlownFactDaily">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Alexandre Galke">
 <meta property="og:description" content="I build small, fast apps for Linux and Android, mostly in Rust, Kotlin and TypeScript.">
@@ -20,6 +31,173 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://xbeurre.github.io/#website",
+      "url": "https://xbeurre.github.io/",
+      "name": "Alexandre Galke",
+      "description": "I build small, fast apps for Linux and Android, mostly in Rust, Kotlin and TypeScript.",
+      "inLanguage": "en",
+      "author": { "@id": "https://xbeurre.github.io/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://xbeurre.github.io/#profilepage",
+      "url": "https://xbeurre.github.io/",
+      "name": "Alexandre Galke",
+      "isPartOf": { "@id": "https://xbeurre.github.io/#website" },
+      "mainEntity": { "@id": "https://xbeurre.github.io/#person" },
+      "dateModified": "2026-12-30"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://xbeurre.github.io/#person",
+      "name": "Alexandre Galke",
+      "alternateName": "xBeurre",
+      "url": "https://xbeurre.github.io/",
+      "image": "https://xbeurre.github.io/assets/portrait-1200.jpg",
+      "description": "Independent software developer building small, fast, privacy-first apps for Linux, Android, macOS, and Windows in Rust, Kotlin, and TypeScript.",
+      "knowsLanguage": ["fr", "de", "en", "ru"],
+      "knowsAbout": ["Rust", "Kotlin", "TypeScript", "Linux", "Wayland", "GTK", "WebKitGTK", "Android", "Jetpack Compose", "Tauri", "AI agents"],
+      "sameAs": [
+        "https://github.com/xBeurre",
+        "https://www.youtube.com/@MindBlownFactDaily",
+        "https://xbeurre.github.io/observatory/"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://xbeurre.github.io/#projects",
+      "name": "Software projects by Alexandre Galke",
+      "itemListElement": [
+        {
+          "@type": "SoftwareApplication",
+          "position": 1,
+          "name": "Dynamite Island",
+          "applicationCategory": "DesktopEnhancement",
+          "operatingSystem": "Linux (MangoWM)",
+          "programmingLanguage": "Rust",
+          "license": "https://spdx.org/licenses/GPL-3.0-only.html",
+          "description": "A Dynamic Island for the mangoWM Wayland desktop written in Rust and wlr-layer-shell with app launcher, music, control centre, calendar, wallpapers, themes, power menu, and clipboard.",
+          "url": "https://xbeurre.github.io/#dynamite-island",
+          "codeRepository": "https://github.com/xBeurre/dynamite-island",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 2,
+          "name": "Rill",
+          "applicationCategory": "BrowserApplication",
+          "operatingSystem": "Linux",
+          "softwareVersion": "1.1.0",
+          "programmingLanguage": "Rust",
+          "license": "https://spdx.org/licenses/MIT.html",
+          "description": "A small, quiet native web browser for Linux built with Rust, GTK 3, and WebKitGTK 4.1 with vertical tabs, Spaces, and built-in ad blocking.",
+          "url": "https://xbeurre.github.io/Rill/",
+          "codeRepository": "https://github.com/xBeurre/Rill",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 3,
+          "name": "ColorOS 17 for Gboard",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Android",
+          "softwareVersion": "2.0.2",
+          "programmingLanguage": "Java",
+          "license": "https://spdx.org/licenses/GPL-3.0-only.html",
+          "description": "Unofficial Morphe patch bringing ColorOS 17 UI, Liquid Glass keys, and Rambler offline voice typing in German, French, and English to Gboard.",
+          "url": "https://xbeurre.github.io/#coloros17-gboard",
+          "codeRepository": "https://github.com/xBeurre/coloros17-gboard",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        },
+        {
+          "@type": "MobileApplication",
+          "position": 4,
+          "name": "Hörraum",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "Android 8+",
+          "softwareVersion": "2.6",
+          "programmingLanguage": "Kotlin",
+          "license": "https://spdx.org/licenses/Apache-2.0.html",
+          "description": "Independent open-source Android podcast player with curated F.A.Z. catalogue, FAZ+ support, custom RSS feeds, offline playback, timed transcripts, and Android Auto.",
+          "url": "https://xbeurre.github.io/hoerraum/",
+          "codeRepository": "https://github.com/xBeurre/hoerraum",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        },
+        {
+          "@type": "MobileApplication",
+          "position": 5,
+          "name": "Prism",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Android",
+          "softwareVersion": "1.7",
+          "programmingLanguage": "Kotlin",
+          "license": "https://spdx.org/licenses/MIT.html",
+          "description": "Android app that asks ChatGPT, Claude, and Gemini the same question in parallel to compare answers on one screen.",
+          "url": "https://xbeurre.github.io/#prism",
+          "codeRepository": "https://github.com/xBeurre/Prism",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 6,
+          "name": "VoxForge",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "macOS, Windows",
+          "softwareVersion": "1.0.0",
+          "programmingLanguage": ["Rust", "TypeScript"],
+          "license": "https://spdx.org/licenses/MIT.html",
+          "description": "Privacy-first push-to-talk dictation powered by local Whisper transcription built with Tauri 2 and Rust.",
+          "url": "https://xbeurre.github.io/#voxforge",
+          "codeRepository": "https://github.com/xBeurre/voxforge",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 7,
+          "name": "beurre",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Linux, macOS, Windows",
+          "programmingLanguage": "TypeScript",
+          "license": "https://spdx.org/licenses/MIT.html",
+          "description": "Fast agentic coding CLI harness built on Bun in TypeScript with interactive mid-turn steering and multi-model relay gateway integration.",
+          "url": "https://relay-gw.pages.dev",
+          "codeRepository": "https://github.com/xBeurre/beurre",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 8,
+          "name": "ForgeRoom",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Desktop",
+          "softwareVersion": "0.2.0",
+          "programmingLanguage": ["Rust", "TypeScript"],
+          "description": "Desktop workspace for AI-assisted software development made with Tauri 2 and SvelteKit.",
+          "url": "https://xbeurre.github.io/#forgeroom",
+          "codeRepository": "https://github.com/xBeurre/ForgeRoom",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "position": 9,
+          "name": "qwen-bridge",
+          "programmingLanguage": "JavaScript",
+          "description": "OpenAI-compatible Node.js API bridge for Qwen models via official Qwen Code CLI or Alibaba Cloud Model Studio.",
+          "url": "https://qwen-bridge.netlify.app/",
+          "codeRepository": "https://github.com/xBeurre/qwen-bridge",
+          "author": { "@id": "https://xbeurre.github.io/#person" }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>
 document.documentElement.classList.add("js");
 try { var t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}

@@ -1,0 +1,104 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Alexandre Galke (xBeurre) — Projects & Releases",
+  "home_page_url": "https://xbeurre.github.io/",
+  "feed_url": "https://xbeurre.github.io/feed.json",
+  "description": "Small, fast, privacy-first apps for Linux, Android, macOS, and Windows in Rust, Kotlin, and TypeScript.",
+  "language": "en",
+  "authors": [
+    {
+      "name": "Alexandre Galke",
+      "url": "https://github.com/xBeurre"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://xbeurre.github.io/hoerraum/#v2.6",
+      "url": "https://xbeurre.github.io/hoerraum/",
+      "external_url": "https://github.com/xBeurre/hoerraum/releases/tag/v2.6",
+      "title": "Hörraum v2.6 — Android Podcast Player",
+      "content_text": "Open-source Kotlin and Jetpack Compose podcast player for Android 8+ with a curated F.A.Z. catalogue, FAZ+ support, custom RSS feeds, offline downloads, timed transcripts, Voice Boost, Android Auto, and 10 languages.",
+      "date_modified": "2026-12-30T15:05:38Z",
+      "tags": ["android", "kotlin", "podcast", "rss", "open-source"]
+    },
+    {
+      "id": "https://github.com/xBeurre/beurre",
+      "url": "https://github.com/xBeurre/beurre",
+      "title": "beurre — Terminal Agentic Coding Harness",
+      "content_text": "Fast TypeScript and Bun CLI coding agent with mid-turn interactive steering, live reasoning telemetry, and multi-model relay gateway integration.",
+      "date_modified": "2026-12-29T20:32:32Z",
+      "tags": ["typescript", "bun", "ai-agent", "cli"]
+    },
+    {
+      "id": "https://github.com/xBeurre/coloros17-gboard#v2.0.2",
+      "url": "https://github.com/xBeurre/coloros17-gboard",
+      "external_url": "https://github.com/xBeurre/coloros17-gboard/releases/tag/v2.0.2",
+      "title": "ColorOS 17 for Gboard v2.0.2",
+      "content_text": "Unofficial Morphe patch bringing ColorOS 17 UI, Liquid Glass keys, and offline Rambler voice typing in German, French, and English to Gboard 18.8.3.",
+      "date_modified": "2026-12-28T09:00:14Z",
+      "tags": ["android", "java", "gboard", "offline-voice"]
+    },
+    {
+      "id": "https://github.com/xBeurre/dynamite-island",
+      "url": "https://github.com/xBeurre/dynamite-island",
+      "title": "Dynamite Island — Dynamic Island for MangoWM",
+      "content_text": "Pure Rust and wlr-layer-shell Dynamic Island for the MangoWM Wayland compositor (~36.39 MB peak RSS) with launcher, music, control centre, calendar, wallpapers, themes, power menu, and clipboard.",
+      "date_modified": "2026-12-27T13:07:06Z",
+      "tags": ["rust", "linux", "wayland", "mangowm"]
+    },
+    {
+      "id": "https://github.com/xBeurre/Prism#v1.7",
+      "url": "https://github.com/xBeurre/Prism",
+      "external_url": "https://github.com/xBeurre/Prism/releases/tag/v1.7",
+      "title": "Prism v1.7 — Side-by-Side AI Comparison for Android",
+      "content_text": "Kotlin Android app asking ChatGPT, Claude, and Gemini the same question in parallel to compare answers on one screen.",
+      "date_modified": "2026-12-25T10:44:11Z",
+      "tags": ["android", "kotlin", "ai"]
+    },
+    {
+      "id": "https://xbeurre.github.io/observatory/",
+      "url": "https://xbeurre.github.io/observatory/",
+      "external_url": "https://github.com/xBeurre/observatory",
+      "title": "The Curiosity Observatory — 3D Portfolio",
+      "content_text": "Interactive Three.js 3D portfolio featuring detailed case files for VoxForge, Rill, Dynamite Island, Beurre, ModelBench, and MindBlown Facts.",
+      "date_modified": "2026-12-22T16:07:32Z",
+      "tags": ["threejs", "portfolio", "3d"]
+    },
+    {
+      "id": "https://xbeurre.github.io/Rill/#v1.1.0",
+      "url": "https://xbeurre.github.io/Rill/",
+      "external_url": "https://github.com/xBeurre/Rill/releases/tag/v1.1.0",
+      "title": "Rill v1.1.0 — Quiet Native Web Browser for Linux",
+      "content_text": "Native Linux browser built with Rust, GTK 3, and WebKitGTK 4.1. Features vertical and top tabs, Spaces, 15,775 EasyList and EasyPrivacy rules, and automatic idle tab sleep with no bundled Chromium or telemetry.",
+      "date_modified": "2026-11-28T12:26:33Z",
+      "tags": ["rust", "linux", "gtk", "webkitgtk", "browser"]
+    },
+    {
+      "id": "https://github.com/xBeurre/ForgeRoom#v0.2.0",
+      "url": "https://github.com/xBeurre/ForgeRoom",
+      "external_url": "https://github.com/xBeurre/ForgeRoom/releases/tag/v0.2.0",
+      "title": "ForgeRoom v0.2.0 — Desktop Workspace for AI-Assisted Development",
+      "content_text": "Desktop workspace for AI-assisted software development built with Tauri 2, SvelteKit, Rust, and TypeScript.",
+      "date_modified": "2026-07-26T07:35:55Z",
+      "tags": ["tauri", "rust", "sveltekit", "ai"]
+    },
+    {
+      "id": "https://github.com/xBeurre/voxforge#v1.0.0",
+      "url": "https://github.com/xBeurre/voxforge",
+      "external_url": "https://github.com/xBeurre/voxforge/releases/tag/v1.0.0",
+      "title": "VoxForge v1.0.0 — Local Push-to-Talk Dictation",
+      "content_text": "Privacy-first push-to-talk Whisper dictation for macOS and Windows built with Tauri 2, Rust, and whisper.cpp.",
+      "date_modified": "2026-06-05T08:15:20Z",
+      "tags": ["rust", "tauri", "whisper", "dictation"]
+    },
+    {
+      "id": "https://xbeurre.github.io/rss-reader-m3-pwa/",
+      "url": "https://xbeurre.github.io/rss-reader-m3-pwa/",
+      "external_url": "https://github.com/xBeurre/rss-reader-m3-pwa",
+      "title": "RSS Scraper — Material You 3 Expressive PWA",
+      "content_text": "Offline-first installable RSS reader PWA with Material You 3 Expressive styling, IndexedDB storage, OPML import/export, and optional BYOK OpenAI summarization.",
+      "date_modified": "2026-05-31T14:11:50Z",
+      "tags": ["pwa", "rss", "material-you"]
+    }
+  ]
+}
