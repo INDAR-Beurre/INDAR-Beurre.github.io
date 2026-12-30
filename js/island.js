@@ -21,7 +21,7 @@
     { name: "ForgeRoom", note: "Workspace for AI-assisted development", id: "forgeroom", letter: "F", words: "tauri sveltekit desktop" },
     { name: "qwen-bridge", note: "OpenAI-compatible API for Qwen models", id: "qwen-bridge", letter: "q", words: "ai server" },
     { get name() { return isDark() ? "Use light colours" : "Use dark colours"; }, note: "Changes this page and remembers it here", get letter() { return isDark() ? "☼" : "☾"; }, words: "theme mode appearance light dark colors", run: toggleTheme },
-    { name: "INDAR-Beurre on GitHub", note: "All my code, and where to reach me", avatar: true, words: "contact profile source", run: () => { location.href = "https://github.com/INDAR-Beurre"; } },
+    { name: "xBeurre on GitHub", note: "All my code, and where to reach me", avatar: true, words: "contact profile source", run: () => { location.href = "https://github.com/xBeurre"; } },
   ];
 
   let shown = [], active = 0, open = false, opener = pill;
